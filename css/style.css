@@ -4,4 +4,33 @@ html, body {
 
 .hero1 {
     height: 100%;
+    background-image: url("https://www.finditcambridge.org/sites/default/files/styles/findit_opportunity_image_large/public/crls_logo_with_writing.jpg?itok=RMV9clAL");
+    background-size: cover;
+}
+.hero2 {
+    height: 100%;
+    background-image: linear-gradient(   0deg,
+   hsl(240deg 77% 77%) 0%,
+   hsl(245deg 78% 77%) 12%,
+   hsl(251deg 78% 77%) 22%,
+   hsl(256deg 76% 77%) 29%,
+   hsl(262deg 77% 76%) 35%,
+   hsl(267deg 77% 76%) 40%,
+   hsl(273deg 77% 76%) 45%,
+   hsl(278deg 76% 76%) 48%,
+   hsl(284deg 76% 75%) 51%,
+   hsl(289deg 76% 75%) 54%,
+   hsl(294deg 77% 75%) 56%,
+   hsl(300deg 77% 75%) 58%,
+   hsl(305deg 76% 74%) 61%,
+   hsl(311deg 76% 74%) 63%,
+   hsl(317deg 76% 74%) 65%,
+   hsl(322deg 76% 74%) 68%,
+   hsl(327deg 75% 73%) 71%,
+   hsl(333deg 75% 73%) 74%,
+   hsl(338deg 75% 73%) 78%,
+   hsl(343deg 76% 73%) 83%,
+   hsl(349deg 74% 72%) 88%,
+   hsl(354deg 75% 72%) 93%,
+   hsl(0deg 75% 72%) 100%);
 }
